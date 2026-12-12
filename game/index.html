@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070b1d;
+    color: #93a4d8;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 100%);
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    background: #070b1d;
+  }
+  p.status {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p class="status">Lantern Maze — arrows / WASD / click to move · P pause · R restart · M mute</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
